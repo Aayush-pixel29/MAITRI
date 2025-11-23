@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+websockets
+python-multipart
+numpy
+opencv-python-headless
+deepface
+torch
+torchaudio
+transformers
+librosa
+llama-cpp-python
+SQLAlchemy

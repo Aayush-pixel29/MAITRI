@@ -1,0 +1,16 @@
+# --- Ignore these Python files ---
+backend/venv/
+backend/__pycache__/
+*.pyc
+.env
+
+# --- Ignore these Node/Frontend files ---
+frontend/node_modules/
+frontend/.svelte-kit/
+frontend/dist/
+.DS_Store
+
+# --- Ignore Large AI Models ---
+*.gguf
+*.bin
+backend/models/
